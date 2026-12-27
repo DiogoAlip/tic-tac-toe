@@ -1,7 +1,7 @@
 import React from "react";
 
 type Props = {
-  children?: JSX.Element | number;
+  children?: React.JSX.Element | number;
   isSelected?: boolean;
   updateBoard?: () => void;
   index?: number;

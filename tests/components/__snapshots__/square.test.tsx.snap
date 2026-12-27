@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`square.jsx Square should match with the snapshot 1`] = `
+exports[`square.jsx > Square should match with the snapshot 1`] = `
 <div>
   <div
     class="square "
